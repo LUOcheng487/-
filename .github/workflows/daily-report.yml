@@ -40,4 +40,4 @@ jobs:
           DING_SECRET: ${{ secrets.DING_SECRET }}
           REPORT_DATE: ${{ github.event.inputs.date }}
           FORCE: ${{ github.event.inputs.force }}
-        run: python report/daily_report.py --data-dir data
+        run: python report/daily_report.py --data-dir data --config config.cloud.json

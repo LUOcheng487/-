@@ -4,3 +4,4 @@ data/*.tmp
 data/_sync_log_*.jsonl
 logs/
 *.bak
+config.json
